@@ -1,3 +1,6 @@
 
 ##Förändringar i API-koden
-* Installerade ett gem, "rack-cros" för att kunna göra cross access origin bla bla
+* Installerade ett gem, "rack-cros" för att underlätta att skriva kod för Cross-Origin Resource Sharing(CORS).
+* Skapade ny get-metod. Get_creator_by_email. När en användare loggat in så hämtas dess uppgifter.
+* Tog bort en rad kod när man skulle lägga till flera Locations till en Restaurant, som gav en 500 när jag ville lägga till flera Locations till en Restaurant.
+
